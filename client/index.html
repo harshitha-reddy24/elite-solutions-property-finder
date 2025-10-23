@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Solutions Pvt Ltd | Home - Real-Time Property Search</title> 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="logo"><a href="index.html">Elite Solutions Pvt Ltd</a></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="features.html">Features</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="careers.html">Careers</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html" class="cta-button">Login/Signup</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="real-time-banner">
+        <p id="real-time-status-message">⚡ Real-Time Alert: Connecting to live property stream...</p>
+    </div>
+
+    <main>
+        <section class="hero">
+            <h1>Find Your Dream Property, In Real Time.</h1>
+            <p>Get instant updates on apartments, houses, studios, and more. Your next home is waiting.</p>
+        </section>
+
+        <div class="container search-bar">
+            <input type="text" id="search-location" placeholder="Enter Location (City, Area, Zip)" style="flex-basis: 30%;">
+            
+            <select id="search-type" style="flex-basis: 15%;">
+                <option value="">Property Type</option>
+                <option value="house">House</option>
+                <option value="apartment">Apartment</option>
+                <option value="condo">Condo</option>
+                <option value="studio">Studio</option>
+                <option value="land">Land</option>
+                <option value="commercial">Commercial</option>
+            </select>
+            
+            <select id="search-price" style="flex-basis: 15%;">
+    <option value="">Price Range</option>
+    <option value="0-7500000">Below 75 Lakhs</option>
+    <option value="7500000-15000000">75 Lakhs - 1.5 Crores</option>
+    <option value="15000000-25000000">1.5 Crores - 2.5 Crores</option>
+    <option value="25000000-50000000">2.5 Crores - 5 Crores</option>
+    <option value="50000000+">5 Crores +</option>
+</select>
+            
+            <select id="search-beds" style="flex-basis: 15%;">
+                <option value="">Beds</option>
+                <option value="1">1+</option>
+                <option value="2">2+</option>
+                <option value="3">3+</option>
+                <option value="4">4+</option>
+            </select>
+            
+            <button id="search-button" style="flex-basis: 20%;">Search Live</button>
+        </div>
+
+        <section id="featured-listings" class="container">
+            <h2 class="text-center mb-4">⚡ New & Hot Listings (Real-Time Feed)</h2>
+            <div class="grid-container" id="listings-container">
+                </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Elite Solutions Pvt Ltd Property. Real-Time Listings, Always.</p>
+    </footer>
+
+    <script src="https://cdn.socket.io/4.7.2/socket.io.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
